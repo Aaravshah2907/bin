@@ -1,0 +1,14 @@
+#!/bin/bash
+TITLE="${1:-󰌵 Sylphrena}"
+MESSAGE="${2:-Journey before destination.}"
+
+# 1. Tmux In-App Toast (non-blocking)
+if [ -n "$TMUX" ]; then
+    tmux display-message -d 4000 "#[fg=#1A2A3A,bg=#00A8E8,bold] $TITLE #[default] #[fg=#C8E8F5] $MESSAGE "
+fi
+
+# 2. Native macOS Banner
+osascript -e "display notification \"$MESSAGE\" with title \"$TITLE\""
+
+# 3. Chime (Soft glass sound in background)
+afplay /System/Library/Sounds/Glass.aiff &
