@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+# Sylphrena & Kaladin Color Palette Tool
+
+cat << 'EOF'
+===================================================================
+              SYLPHRENA & KALADIN COLOR PALETTE
+===================================================================
+
+[ SYLPHRENA (The Ancient Daughter & Honorspren) ]
+  #F0F8FF - Stormlight Core / Highstorm White  (Pure stormlight energy)
+  #00E5FF - Honorspren Luminous Cyan         (Translucent ribbon & mist)
+  #38BDF8 - Radiant Syl Blue                 (Vibrant active spren light)
+  #A5F3FC - Windrunner Vapor                 (Air currents & soft mist)
+  #0284C7 - Ancient Daughter Sapphire        (Noble origins & deep sky)
+  #FACC15 - Gloryspren Shimmer               (Golden glow of triumph)
+  #E2E8F0 - Ethereal Opal/Silver             (Shifting dress & weapon form)
+  #F97316 - Lover of Leaves Amber            (Playful autumn leaf shape)
+
+[ KALADIN (The Windrunner & Captain of Bridge 4) ]
+  #1D4ED8 - Bridge Four Cobalt               (Cobalt Guard uniform blue)
+  #0F172A - Kholinar Navy                    (Militaristic deep dark tone)
+  #1E293B - Stormblessed Charcoal            (Despair, gloom, storm clouds)
+  #991B1B - Shash Brand Crimson              (Slave brand on forehead)
+  #94A3B8 - Spearhead Steel                  (Polished spearhead metal)
+  #475569 - Chasm Rock Slate                 (Damp rock of Shattered Plains)
+  #334155 - Highstorm Thunder Gray           (Turbulent heavy clouds)
+  #D97706 - Fleet-Footed Ochre               (Earth, dust, leather straps)
+
+[ DUALITY & THE BOND (The Third Ideal) ]
+  #22D3EE - Stormlight Surge                 (Electric surge discharge)
+  #E0F2FE - Sylspear Spark                   (Concentrated Shard-spear light)
+  #2563EB - Honor's Will                     (Duty, protection, and flight)
+  #090D16 - Wretch Shadow                    (Deep darkness before the light)
+  #0284C7 - Protection Azure                 (The vow to protect)
+
+[ STANDARD THEME & UI ROLE MAPPINGS ]
+  Primary Main        : #00E5FF (Honorspren Cyan)
+  Primary Dark / Hover: #0284C7 (Ancient Sapphire)
+  Primary Light       : #A5F3FC (Windrunner Vapor)
+  Secondary Main      : #1D4ED8 (Bridge Four Cobalt)
+  Secondary Hover     : #2563EB (Honor's Will)
+  Secondary Light     : #38BDF8 (Radiant Syl Blue)
+  Background Base     : #090D16 (Wretch Shadow)
+  Background Surface  : #0F172A (Kholinar Navy)
+  Text Primary        : #F0F8FF (Stormlight Core White)
+  Text Secondary      : #E2E8F0 (Ethereal Silver)
+  Danger / Error      : #991B1B (Shash Brand Crimson)
+  Warning / Caution   : #FACC15 (Gloryspren Gold)
+
+EOF

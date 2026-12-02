@@ -140,6 +140,33 @@ export SPREN_LOGIC=0xffA8C5DA                 # Cool steel-blue
 export SPREN_LOGIC_T=0xaaA8C5DA
 
 # ──────────────────────────────────────────────
+# SYLPHRENA, KALADIN & HOUSE KHOLIN (Vibrant, Non-Conflicting on #090D16)
+# ──────────────────────────────────────────────
+# Sylphrena (playful, airy, radiant — cyan, mint, autumn leaf, orchid, gold)
+export SYL_CYAN=0xff00E5FF                    # Honorspren Luminous Cyan
+export SYL_CYAN_T=0xbb00E5FF
+export SYL_MINT=0xff2DD4BF                    # Wind-ribbon seafoam mint
+export SYL_MINT_T=0xbb2DD4BF
+export SYL_LEAF=0xffFB923C                    # Lover of Leaves — playful autumn coral-amber
+export SYL_LEAF_T=0xbbFB923C
+export SYL_ORCHID=0xffE879F9                  # Playful spren shimmer — bright orchid-pink
+export SYL_ORCHID_T=0xbbE879F9
+export SYL_GLORY=0xffFACC15                   # Gloryspren triumph gold
+
+# Kaladin & Bridge Four
+export KAL_SURGE=0xff38BDF8                   # Radiant Stormlight surge
+export KAL_COBALT=0xff3B82F6                  # Bridge Four bright cobalt (readable on #090D16)
+export KAL_SPEAR=0xffE2E8F0                   # Spearhead steel silver
+export KAL_CHARCOAL=0xff1E293B                # Stormblessed charcoal
+
+# House Kholin (Dalinar, Adolin, Jasnah, Navani)
+export KHOLIN_BLUE=0xff2563EB                 # Kholin Royal Blue
+export KHOLIN_ADOLIN=0xffFBBF24               # Adolin Shardplate warm gold
+export KHOLIN_JASNAH=0xffA855F7               # Jasnah Elsecaller amethyst
+export KHOLIN_NAVANI=0xffFB7185               # Navani Fabrial ruby-rose
+export KHOLIN_DALINAR=0xff94A3B8              # Dalinar Stormfather slate
+
+# ──────────────────────────────────────────────
 # FUNCTIONAL THEME MAPPINGS
 # These are what sketchybar/plugins reference directly
 # ──────────────────────────────────────────────
