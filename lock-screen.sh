@@ -1,9 +1,4 @@
 #!/bin/bash
 
-osascript <<'EOF'
-tell application "System Events"
-    key code 49 using {command down}
-    delay 0.3
-    key code 21 using {command down}
-end tell
-EOF
+# Native macOS Lock Screen shortcut (Cmd+Ctrl+Q) avoids fragile Spotlight/launcher keychains
+osascript -e 'tell application "System Events" to keystroke "q" using {command down, control down}'
